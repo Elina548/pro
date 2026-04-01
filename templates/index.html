@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎓 Student Mark Tracker</h1>
+
+    <!-- Add Form -->
+    <form action="/add" method="POST" class="form">
+        <input type="text" name="name" placeholder="Student Name" required>
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="text" name="course" placeholder="Course" required>
+        <input type="number" name="marks" placeholder="Marks" required>
+        <button type="submit">Add Student</button>
+    </form>
+
+    <!-- Table -->
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Marks</th>
+            <th>Actions</th>
+        </tr>
+
+        {% for s in students %}
+        <tr>
+            <form action="/update/{{s[0]}}" method="POST">
+                <td>{{s[0]}}</td>
+                <td><input type="text" name="name" value="{{s[1]}}"></td>
+                <td><input type="number" name="age" value="{{s[2]}}"></td>
+                <td><input type="text" name="course" value="{{s[3]}}"></td>
+                <td><input type="number" name="marks" value="{{s[4]}}"></td>
+                <td>
+                    <button class="update">Update</button>
+                    <a href="/delete/{{s[0]}}" class="delete">Delete</a>
+                </td>
+            </form>
+        </tr>
+        {% endfor %}
+    </table>
+
+</div>
+<p>Elina Angel J</p>
+
+</body>
+</html>

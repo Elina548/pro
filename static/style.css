@@ -1,0 +1,99 @@
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #52e2ec, #9a3cd5);
+    margin: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+p{
+    text-align: center;
+    color: rgba(14, 13, 13, 0.3);
+}
+
+.form input {
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.update {
+    background: #2196F3;
+}
+
+.delete {
+    color: red;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #4CAF50;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    height: 100vh;
+
+    /* 💖💙 Pink + Blue Gradient */
+    background: linear-gradient(-45deg, #ff4ecd, #6a5cff, #00c6ff, #ff4ecd);
+    background-size: 400% 400%;
+
+    animation: gradientMove 10s ease infinite;
+}
+
+/* Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
